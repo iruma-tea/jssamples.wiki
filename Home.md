@@ -12,3 +12,8 @@ console.log()
 ```
 <script type="text/javascript" src="jsファイルへのパス"></script>
 ```
+
+## 1.3. 変数の宣言
+```
+let 変数名;
+```
